@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Desk Buddy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <header>
+            <div>
+                <h1>Smart Desk Buddy</h1>
+                <p>Your little companion</p>
+            </div>
+            <span id="status" class="status">Offline</span>
+        </header>
+
+        <!-- LOGIN -->
+        <section id="loginSection" class="panel">
+            <h2>Welcome Back!</h2>
+            <p>Login to control your Buddy remotely.</p>
+
+            <input id="email" type="email" placeholder="Your email">
+            <input id="password" type="password" placeholder="Password">
+
+            <button id="loginBtn">Login</button>
+            <p id="loginError" class="error"></p>
+        </section>
+
+        <!-- DASHBOARD -->
+        <main id="dashboard" hidden>
+
+            <section class="buddy-card">
+                <div class="buddy-face">♡</div>
+                <h2>Hello, Buddy!</h2>
+                <p>Your little companion is waiting for you.</p>
+            </section>
+
+            <section class="panel">
+                <h2>Send a Message</h2>
+                <textarea id="message" placeholder="Write something sweet..."></textarea>
+                <button id="sendMessage">Send Message</button>
+            </section>
+
+            <section class="panel">
+                <h2>Quick Messages</h2>
+                <div class="button-grid">
+                    <button data-message="Good Morning! Have a beautiful day!">Good Morning</button>
+                    <button data-message="Good Night! Sweet dreams!">Good Night</button>
+                    <button data-message="Sending you lots of love!">Send Love</button>
+                    <button data-message="Surprise! You are special!">Surprise</button>
+                </div>
+            </section>
+
+            <section class="panel">
+                <h2>Control Expressions</h2>
+                <div class="button-grid">
+                    <button data-mood="HAPPY">Happy</button>
+                    <button data-mood="SAD">Sad</button>
+                    <button data-mood="LOVE">Love</button>
+                    <button data-mood="EXCITED">Excited</button>
+                    <button data-mood="SURPRISED">Surprised</button>
+                    <button data-mood="SLEEPY">Sleepy</button>
+                </div>
+            </section>
+
+            <section class="panel">
+                <h2>Connection</h2>
+                <p id="connectionText">Waiting for connection...</p>
+                <button id="logoutBtn" class="logout">Logout</button>
+            </section>
+
+        </main>
+
+        <footer>Made with love for your Smart Desk Buddy</footer>
+
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
